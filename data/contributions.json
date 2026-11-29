@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91756
+      "stars": 91761
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 82586
+      "stars": 82606
     },
     {
       "repo": "py-pdf/pypdf",
@@ -53,7 +53,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 3890
+      "stars": 3891
     },
     {
       "repo": "mikedh/trimesh",
@@ -93,7 +93,7 @@
           "title": "Fix crash when the dynamic relocation table header is cut short"
         }
       ],
-      "stars": 2091
+      "stars": 2092
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
