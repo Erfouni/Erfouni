@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91827
+      "stars": 91848
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 82725
+      "stars": 82768
     },
     {
       "repo": "py-pdf/pypdf",
@@ -33,7 +33,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10323
+      "stars": 10326
     },
     {
       "repo": "fonttools/fonttools",
@@ -43,7 +43,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5345
+      "stars": 5346
     },
     {
       "repo": "gumyr/build123d",
@@ -53,7 +53,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 3918
+      "stars": 3929
     },
     {
       "repo": "mikedh/trimesh",
@@ -63,7 +63,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3733
+      "stars": 3734
     },
     {
       "repo": "cantools/cantools",
@@ -73,7 +73,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2333
+      "stars": 2334
     },
     {
       "repo": "pydicom/pydicom",
@@ -103,7 +103,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1633
+      "stars": 1637
     },
     {
       "repo": "mozman/ezdxf",
@@ -117,7 +117,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1553
+      "stars": 1554
     },
     {
       "repo": "nipy/nibabel",
@@ -221,7 +221,7 @@
           "title": "Clarify when long jump updates take the site down."
         }
       ],
-      "stars": 214
+      "stars": 212
     },
     {
       "repo": "ryanrosello-og/playwright-slack-report",
