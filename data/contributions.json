@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91848
+      "stars": 91862
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 82768
+      "stars": 82805
     },
     {
       "repo": "py-pdf/pypdf",
@@ -33,7 +33,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10326
+      "stars": 10329
     },
     {
       "repo": "fonttools/fonttools",
@@ -43,7 +43,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5346
+      "stars": 5350
     },
     {
       "repo": "gumyr/build123d",
@@ -53,7 +53,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 3929
+      "stars": 3947
     },
     {
       "repo": "mikedh/trimesh",
@@ -63,7 +63,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3734
+      "stars": 3736
     },
     {
       "repo": "cantools/cantools",
@@ -73,7 +73,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2334
+      "stars": 2335
     },
     {
       "repo": "pydicom/pydicom",
@@ -103,7 +103,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1637
+      "stars": 1641
     },
     {
       "repo": "mozman/ezdxf",
@@ -117,7 +117,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1554
+      "stars": 1556
     },
     {
       "repo": "nipy/nibabel",
@@ -221,7 +221,7 @@
           "title": "Clarify when long jump updates take the site down."
         }
       ],
-      "stars": 212
+      "stars": 213
     },
     {
       "repo": "ryanrosello-og/playwright-slack-report",
@@ -344,16 +344,6 @@
       "stars": 19
     },
     {
-      "repo": "whut09/Awesome-AI-Engineering-Agents",
-      "prs": [
-        {
-          "number": 2,
-          "title": "Add SolidWorks GPT Plugin to Structural and CAD Engineering"
-        }
-      ],
-      "stars": 10
-    },
-    {
       "repo": "oscarbol09/jvm-mcp",
       "prs": [
         {
@@ -363,6 +353,16 @@
         {
           "number": 228,
           "title": "fix(core): serialize paths as JSON strings"
+        }
+      ],
+      "stars": 11
+    },
+    {
+      "repo": "whut09/Awesome-AI-Engineering-Agents",
+      "prs": [
+        {
+          "number": 2,
+          "title": "Add SolidWorks GPT Plugin to Structural and CAD Engineering"
         }
       ],
       "stars": 10
