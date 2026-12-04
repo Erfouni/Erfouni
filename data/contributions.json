@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91862
+      "stars": 91874
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 82805
+      "stars": 82840
     },
     {
       "repo": "py-pdf/pypdf",
@@ -33,7 +33,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10329
+      "stars": 10330
     },
     {
       "repo": "fonttools/fonttools",
@@ -43,7 +43,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5350
+      "stars": 5349
     },
     {
       "repo": "gumyr/build123d",
@@ -53,7 +53,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 3947
+      "stars": 3956
     },
     {
       "repo": "mikedh/trimesh",
@@ -63,7 +63,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3736
+      "stars": 3741
     },
     {
       "repo": "cantools/cantools",
@@ -73,7 +73,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2335
+      "stars": 2337
     },
     {
       "repo": "pydicom/pydicom",
@@ -103,7 +103,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1641
+      "stars": 1644
     },
     {
       "repo": "mozman/ezdxf",
@@ -117,7 +117,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1556
+      "stars": 1561
     },
     {
       "repo": "nipy/nibabel",
@@ -193,7 +193,7 @@
           "title": "fix(remote): preserve IPv6 brackets in blob upload locations"
         }
       ],
-      "stars": 302
+      "stars": 303
     },
     {
       "repo": "pycollada/pycollada",
@@ -221,7 +221,7 @@
           "title": "Clarify when long jump updates take the site down."
         }
       ],
-      "stars": 213
+      "stars": 212
     },
     {
       "repo": "ryanrosello-og/playwright-slack-report",
