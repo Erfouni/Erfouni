@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91894
+      "stars": 91893
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 82886
+      "stars": 82905
     },
     {
       "repo": "py-pdf/pypdf",
@@ -33,7 +33,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10331
+      "stars": 10332
     },
     {
       "repo": "fonttools/fonttools",
@@ -53,7 +53,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 3972
+      "stars": 3977
     },
     {
       "repo": "mikedh/trimesh",
@@ -63,7 +63,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3742
+      "stars": 3744
     },
     {
       "repo": "cantools/cantools",
@@ -103,7 +103,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1648
+      "stars": 1649
     },
     {
       "repo": "mozman/ezdxf",
@@ -221,7 +221,7 @@
           "title": "Clarify when long jump updates take the site down."
         }
       ],
-      "stars": 212
+      "stars": 211
     },
     {
       "repo": "ryanrosello-og/playwright-slack-report",
@@ -297,7 +297,7 @@
           "title": "fix(gouncer): clean account names before validation"
         }
       ],
-      "stars": 43
+      "stars": 42
     },
     {
       "repo": "CallMeJones/blender-agent-bridge",
@@ -379,7 +379,7 @@
           "title": "Fix the remaining Windows test-suite failures"
         }
       ],
-      "stars": 9
+      "stars": 10
     },
     {
       "repo": "PicadoLabs/build-with-ai",
@@ -389,7 +389,7 @@
           "title": "fix(templates): resolve custom templates in the requested workspace"
         }
       ],
-      "stars": 8
+      "stars": 9
     },
     {
       "repo": "Elysium-Labs-EU/eos",
