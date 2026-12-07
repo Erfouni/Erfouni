@@ -39,20 +39,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-684cea707aa7.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-7bf33c086990.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 91,912 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-a58883e1216b.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-6193d7807673.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 91,915 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-1573f98aabef.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-8676a239f892.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 82,989 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-199baeb748dd.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-6c673e97968c.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 83,036 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pull/1829">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-5d06c52c8e1a.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-90d8fc1422e8.svg" width="250" alt="erkamyaman/rust-anything — fix(record): generate BigInt values for bigint parameters Merged: #1829. 14,697 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-561130a2269b.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-af63e76c1740.svg" width="250" alt="erkamyaman/rust-anything — fix(record): generate BigInt values for bigint parameters Merged: #1829. 14,802 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -63,14 +63,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/fonttools/fonttools/pull/4254">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-fc56fa6d8a46.svg" />
-    <img src="./assets/contributions/fonttools--fonttools-compact-light-a0c9d377cc60.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,350 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-2553c253d696.svg" />
+    <img src="./assets/contributions/fonttools--fonttools-compact-light-318d940e998d.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,351 stars." />
   </picture>
   </a>
   <a href="https://github.com/gumyr/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/gumyr--build123d-compact-dark-c502f60f6710.svg" />
-    <img src="./assets/contributions/gumyr--build123d-compact-light-3552c3623cf0.svg" width="250" alt="gumyr/build123d — Deterministic shape ordering for reproducible CAD operations. Merged: #1489. 3,991 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/gumyr--build123d-compact-dark-f898b25af59a.svg" />
+    <img src="./assets/contributions/gumyr--build123d-compact-light-89d439eaf82e.svg" width="250" alt="gumyr/build123d — Deterministic shape ordering for reproducible CAD operations. Merged: #1489. 3,994 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
@@ -111,8 +111,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-c662e75820ae.svg" />
-    <img src="./assets/contributions/mozman--ezdxf-compact-light-3e896de38fda.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,564 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-3ffb9c05287d.svg" />
+    <img src="./assets/contributions/mozman--ezdxf-compact-light-7bd92e229415.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,565 stars." />
   </picture>
   </a>
   <a href="https://github.com/nipy/nibabel/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -217,16 +217,16 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <img src="./assets/contributions/alessioricco--certo-compact-light-f03e8a1b385d.svg" width="250" alt="alessioricco/Certo — Fix the remaining Windows test-suite failures Merged: #8, #29. 12 stars." />
   </picture>
   </a>
-  <a href="https://github.com/oscarbol09/jvm-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/oscarbol09--jvm-mcp-compact-dark-e5788cc370e1.svg" />
-    <img src="./assets/contributions/oscarbol09--jvm-mcp-compact-light-9e2710fe4273.svg" width="250" alt="oscarbol09/jvm-mcp — fix(core): serialize paths as JSON strings Merged: #96, #228. 11 stars." />
-  </picture>
-  </a>
   <a href="https://github.com/whut09/Awesome-AI-Engineering-Agents/pull/2">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/whut09--awesome-ai-engineering-agents-compact-dark-c0701dd45294.svg" />
     <img src="./assets/contributions/whut09--awesome-ai-engineering-agents-compact-light-ecae22cdb361.svg" width="250" alt="whut09/Awesome-AI-Engineering-Agents — Contribute the SolidWorks GPT Plugin to the CAD agent catalog. Merged: #2. 10 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/oscarbol09/jvm-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/oscarbol09--jvm-mcp-compact-dark-02a962da2a73.svg" />
+    <img src="./assets/contributions/oscarbol09--jvm-mcp-compact-light-16c09087640f.svg" width="250" alt="oscarbol09/jvm-mcp — fix(core): serialize paths as JSON strings Merged: #96, #228. 10 stars." />
   </picture>
   </a>
   <a href="https://github.com/PicadoLabs/build-with-ai/pull/175">

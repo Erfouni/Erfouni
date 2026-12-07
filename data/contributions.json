@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91912
+      "stars": 91915
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 82989
+      "stars": 83036
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -29,7 +29,7 @@
           "title": "fix(record): generate BigInt values for bigint parameters"
         }
       ],
-      "stars": 14697
+      "stars": 14802
     },
     {
       "repo": "py-pdf/pypdf",
@@ -53,7 +53,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5350
+      "stars": 5351
     },
     {
       "repo": "gumyr/build123d",
@@ -63,7 +63,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 3991
+      "stars": 3994
     },
     {
       "repo": "mikedh/trimesh",
@@ -127,7 +127,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1564
+      "stars": 1565
     },
     {
       "repo": "nipy/nibabel",
@@ -368,6 +368,16 @@
       "stars": 12
     },
     {
+      "repo": "whut09/Awesome-AI-Engineering-Agents",
+      "prs": [
+        {
+          "number": 2,
+          "title": "Add SolidWorks GPT Plugin to Structural and CAD Engineering"
+        }
+      ],
+      "stars": 10
+    },
+    {
       "repo": "oscarbol09/jvm-mcp",
       "prs": [
         {
@@ -377,16 +387,6 @@
         {
           "number": 228,
           "title": "fix(core): serialize paths as JSON strings"
-        }
-      ],
-      "stars": 11
-    },
-    {
-      "repo": "whut09/Awesome-AI-Engineering-Agents",
-      "prs": [
-        {
-          "number": 2,
-          "title": "Add SolidWorks GPT Plugin to Structural and CAD Engineering"
         }
       ],
       "stars": 10
