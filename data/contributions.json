@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91924
+      "stars": 91931
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 83152
+      "stars": 83341
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -29,7 +29,7 @@
           "title": "fix(record): generate BigInt values for bigint parameters"
         }
       ],
-      "stars": 15054
+      "stars": 15256
     },
     {
       "repo": "py-pdf/pypdf",
@@ -43,7 +43,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10334
+      "stars": 10333
     },
     {
       "repo": "fonttools/fonttools",
@@ -53,17 +53,17 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5353
+      "stars": 5354
     },
     {
-      "repo": "gumyr/build123d",
+      "repo": "build123d/build123d",
       "prs": [
         {
           "number": 1489,
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4010
+      "stars": 4016
     },
     {
       "repo": "mikedh/trimesh",
@@ -113,7 +113,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1656
+      "stars": 1657
     },
     {
       "repo": "mozman/ezdxf",
@@ -127,7 +127,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1568
+      "stars": 1569
     },
     {
       "repo": "nipy/nibabel",
@@ -259,7 +259,7 @@
           "title": "fix(runtime): run SFC transition hooks"
         }
       ],
-      "stars": 84
+      "stars": 85
     },
     {
       "repo": "8f4e/8f4e",
