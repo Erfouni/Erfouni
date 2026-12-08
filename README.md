@@ -39,20 +39,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-215fa59583f7.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-56bc8101adad.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 91,919 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-22baa6e0f6f5.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-cfaa852fdede.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 91,924 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-7b88dd488e1d.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-cf37677e982e.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 83,109 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-b05ab5a3293a.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-97db57f16076.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 83,152 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pull/1829">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-a67a75aa4c08.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-801ebfe5b433.svg" width="250" alt="erkamyaman/rust-anything — fix(record): generate BigInt values for bigint parameters Merged: #1829. 14,962 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-446b2a3e5ba3.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-b5f46578b077.svg" width="250" alt="erkamyaman/rust-anything — fix(record): generate BigInt values for bigint parameters Merged: #1829. 15,054 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -63,14 +63,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/fonttools/fonttools/pull/4254">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-6e5dec25f045.svg" />
-    <img src="./assets/contributions/fonttools--fonttools-compact-light-4303e2423909.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,352 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-0f1308c46bff.svg" />
+    <img src="./assets/contributions/fonttools--fonttools-compact-light-0ecd083a4481.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,353 stars." />
   </picture>
   </a>
   <a href="https://github.com/gumyr/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/gumyr--build123d-compact-dark-616dcc0caac3.svg" />
-    <img src="./assets/contributions/gumyr--build123d-compact-light-40a9a07ab05c.svg" width="250" alt="gumyr/build123d — Deterministic shape ordering for reproducible CAD operations. Merged: #1489. 4,000 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/gumyr--build123d-compact-dark-740518c85828.svg" />
+    <img src="./assets/contributions/gumyr--build123d-compact-light-0fa7468129b3.svg" width="250" alt="gumyr/build123d — Deterministic shape ordering for reproducible CAD operations. Merged: #1489. 4,010 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
@@ -87,8 +87,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/pydicom/pydicom/pull/2394">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/pydicom--pydicom-compact-dark-226a6d45a4a6.svg" />
-    <img src="./assets/contributions/pydicom--pydicom-compact-light-aa5f8ca6a6f2.svg" width="250" alt="pydicom/pydicom — Raise EOFError, not struct.error, for a file cut inside an element length Merged: #2394. 2,242 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/pydicom--pydicom-compact-dark-62e039fd3308.svg" />
+    <img src="./assets/contributions/pydicom--pydicom-compact-light-a96fae131ec7.svg" width="250" alt="pydicom/pydicom — Raise EOFError, not struct.error, for a file cut inside an element length Merged: #2394. 2,243 stars." />
   </picture>
   </a>
 </p>
@@ -111,8 +111,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-de3e63368f38.svg" />
-    <img src="./assets/contributions/mozman--ezdxf-compact-light-b8a4896c2262.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,567 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-4ddb654b2791.svg" />
+    <img src="./assets/contributions/mozman--ezdxf-compact-light-2fb61508b78d.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,568 stars." />
   </picture>
   </a>
   <a href="https://github.com/nipy/nibabel/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
