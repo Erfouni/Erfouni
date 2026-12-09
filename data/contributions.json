@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91931
+      "stars": 91939
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 83341
+      "stars": 83489
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -29,7 +29,7 @@
           "title": "fix(record): generate BigInt values for bigint parameters"
         }
       ],
-      "stars": 15256
+      "stars": 15379
     },
     {
       "repo": "py-pdf/pypdf",
@@ -43,7 +43,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10333
+      "stars": 10334
     },
     {
       "repo": "fonttools/fonttools",
@@ -53,7 +53,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5354
+      "stars": 5355
     },
     {
       "repo": "build123d/build123d",
@@ -63,7 +63,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4016
+      "stars": 4021
     },
     {
       "repo": "mikedh/trimesh",
@@ -73,7 +73,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3748
+      "stars": 3749
     },
     {
       "repo": "cantools/cantools",
@@ -83,7 +83,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2340
+      "stars": 2341
     },
     {
       "repo": "pydicom/pydicom",
@@ -113,7 +113,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1657
+      "stars": 1658
     },
     {
       "repo": "mozman/ezdxf",
@@ -127,7 +127,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1569
+      "stars": 1571
     },
     {
       "repo": "nipy/nibabel",
@@ -317,7 +317,7 @@
           "title": "Add deterministic registry summary report"
         }
       ],
-      "stars": 27
+      "stars": 26
     },
     {
       "repo": "GustavoBaranda/chatflow-agent",
@@ -330,16 +330,6 @@
       "stars": 24
     },
     {
-      "repo": "BistaDinesh03/critique",
-      "prs": [
-        {
-          "number": 89,
-          "title": "fix(auth): honor configured session lifetime"
-        }
-      ],
-      "stars": 19
-    },
-    {
       "repo": "rajfirke/provena",
       "prs": [
         {
@@ -349,6 +339,16 @@
         {
           "number": 245,
           "title": "fix: normalize query timestamp bounds to UTC"
+        }
+      ],
+      "stars": 20
+    },
+    {
+      "repo": "BistaDinesh03/critique",
+      "prs": [
+        {
+          "number": 89,
+          "title": "fix(auth): honor configured session lifetime"
         }
       ],
       "stars": 19
