@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91952
+      "stars": 91954
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 83734
+      "stars": 83924
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -31,9 +31,13 @@
         {
           "number": 2058,
           "title": "fix(diff): redact known failure comments and keep their markers"
+        },
+        {
+          "number": 2074,
+          "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 15615
+      "stars": 15760
     },
     {
       "repo": "py-pdf/pypdf",
@@ -67,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4027
+      "stars": 4042
     },
     {
       "repo": "mikedh/trimesh",
@@ -87,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2342
+      "stars": 2344
     },
     {
       "repo": "pydicom/pydicom",
@@ -97,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2243
+      "stars": 2245
     },
     {
       "repo": "erocarrera/pefile",
@@ -235,7 +239,7 @@
           "title": "Clarify when long jump updates take the site down."
         }
       ],
-      "stars": 207
+      "stars": 208
     },
     {
       "repo": "ryanrosello-og/playwright-slack-report",
@@ -321,7 +325,7 @@
           "title": "Add deterministic registry summary report"
         }
       ],
-      "stars": 27
+      "stars": 26
     },
     {
       "repo": "GustavoBaranda/chatflow-agent",
