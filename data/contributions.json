@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91954
+      "stars": 91961
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 83924
+      "stars": 84044
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 15760
+      "stars": 15938
     },
     {
       "repo": "py-pdf/pypdf",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5357
+      "stars": 5358
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4042
+      "stars": 4053
     },
     {
       "repo": "mikedh/trimesh",
@@ -101,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2245
+      "stars": 2246
     },
     {
       "repo": "erocarrera/pefile",
@@ -111,7 +111,25 @@
           "title": "Fix crash when the dynamic relocation table header is cut short"
         }
       ],
-      "stars": 2095
+      "stars": 2096
+    },
+    {
+      "repo": "vshulcz/deja-vu",
+      "prs": [
+        {
+          "number": 6539,
+          "title": "fix(cliarg): preserve Windows drive paths in selectors"
+        },
+        {
+          "number": 6546,
+          "title": "fix(userconfig): handle BOMs and dotted TOML tables"
+        },
+        {
+          "number": 6551,
+          "title": "perf(termwidth): reduce allocations when cutting and wrapping text"
+        }
+      ],
+      "stars": 1781
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -121,7 +139,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1662
+      "stars": 1663
     },
     {
       "repo": "mozman/ezdxf",
@@ -135,7 +153,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1573
+      "stars": 1576
     },
     {
       "repo": "nipy/nibabel",
@@ -149,7 +167,7 @@
           "title": "Raise PARRECError for an image information line with too few values"
         }
       ],
-      "stars": 809
+      "stars": 810
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -159,7 +177,7 @@
           "title": "svg2paths: don't crash on a <path> with no d attribute"
         }
       ],
-      "stars": 643
+      "stars": 644
     },
     {
       "repo": "dranjan/python-plyfile",
@@ -211,7 +229,7 @@
           "title": "fix(remote): preserve IPv6 brackets in blob upload locations"
         }
       ],
-      "stars": 303
+      "stars": 305
     },
     {
       "repo": "pycollada/pycollada",
@@ -383,7 +401,17 @@
           "title": "Add SolidWorks GPT Plugin to Structural and CAD Engineering"
         }
       ],
-      "stars": 10
+      "stars": 11
+    },
+    {
+      "repo": "PicadoLabs/build-with-ai",
+      "prs": [
+        {
+          "number": 175,
+          "title": "fix(templates): resolve custom templates in the requested workspace"
+        }
+      ],
+      "stars": 11
     },
     {
       "repo": "oscarbol09/jvm-mcp",
@@ -398,16 +426,6 @@
         }
       ],
       "stars": 10
-    },
-    {
-      "repo": "PicadoLabs/build-with-ai",
-      "prs": [
-        {
-          "number": 175,
-          "title": "fix(templates): resolve custom templates in the requested workspace"
-        }
-      ],
-      "stars": 9
     },
     {
       "repo": "Elysium-Labs-EU/eos",

@@ -30,8 +30,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
 <a href="https://github.com/search?q=author%3AErfouni+is%3Apr+is%3Amerged+-user%3AErfouni&type=pullrequests">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-aa2ea52cbd0e.svg" />
-    <img src="./assets/contributions/impact-compact-light-d964f76de37e.svg" width="758" alt="Open Source Impact — 42 external projects, 64 merged pull requests" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-3c2b4d72a89a.svg" />
+    <img src="./assets/contributions/impact-compact-light-543e019b7010.svg" width="758" alt="Open Source Impact — 43 external projects, 67 merged pull requests" />
   </picture>
 </a>
 </p>
@@ -39,20 +39,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-667cfe7c8c91.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-537ff115eedf.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 91,954 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-54c5a2a337e3.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-cf6b9621d485.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 91,961 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-902da5f445f8.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-6bfbe03f8a6b.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 83,924 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-139979e3b042.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-105945a34c13.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,044 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-531aa1336bd3.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-2c1afae8e3bf.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 15,760 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-7edf94520649.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-bfdd6faf1d02.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 15,938 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -63,14 +63,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/fonttools/fonttools/pull/4254">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-3b51b7ae3f6e.svg" />
-    <img src="./assets/contributions/fonttools--fonttools-compact-light-df345bf7cc49.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,357 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-dafd088ce7b8.svg" />
+    <img src="./assets/contributions/fonttools--fonttools-compact-light-411ce0706782.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,358 stars." />
   </picture>
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-27b379e286fb.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-915245663166.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,042 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-dedc0b91044d.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-08aceb5e94c9.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,053 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
@@ -87,44 +87,50 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/pydicom/pydicom/pull/2394">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/pydicom--pydicom-compact-dark-04f8ea2c8b6a.svg" />
-    <img src="./assets/contributions/pydicom--pydicom-compact-light-8a8d26ac0208.svg" width="250" alt="pydicom/pydicom — Raise EOFError, not struct.error, for a file cut inside an element length Merged: #2394. 2,245 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/pydicom--pydicom-compact-dark-8252c172ea27.svg" />
+    <img src="./assets/contributions/pydicom--pydicom-compact-light-e608e10f88b5.svg" width="250" alt="pydicom/pydicom — Raise EOFError, not struct.error, for a file cut inside an element length Merged: #2394. 2,246 stars." />
   </picture>
   </a>
 </p>
 
 <details>
-<summary>Show 33 more projects</summary>
+<summary>Show 34 more projects</summary>
 
 <p align="center">
   <a href="https://github.com/erocarrera/pefile/pull/633">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erocarrera--pefile-compact-dark-5754ded44ba5.svg" />
-    <img src="./assets/contributions/erocarrera--pefile-compact-light-dae8c7f5c4d3.svg" width="250" alt="erocarrera/pefile — Fix crash when the dynamic relocation table header is cut short Merged: #633. 2,095 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erocarrera--pefile-compact-dark-0e4128982d27.svg" />
+    <img src="./assets/contributions/erocarrera--pefile-compact-light-42538684e4af.svg" width="250" alt="erocarrera/pefile — Fix crash when the dynamic relocation table header is cut short Merged: #633. 2,096 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-b7b1be43d99c.svg" />
+    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-7625bc104ac7.svg" width="250" alt="vshulcz/deja-vu — perf(termwidth): reduce allocations when cutting and wrapping text Merged: #6539, #6546, #6551. 1,781 stars." />
   </picture>
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-3d0340306325.svg" />
-    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-570958e21e59.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,662 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-76d9c2792d90.svg" />
+    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-4fd9623a12d2.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,663 stars." />
   </picture>
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-e0c79a72aaf5.svg" />
-    <img src="./assets/contributions/mozman--ezdxf-compact-light-5d14dc39946b.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,573 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-4a09a4c972ad.svg" />
+    <img src="./assets/contributions/mozman--ezdxf-compact-light-a89898a128c3.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,576 stars." />
   </picture>
   </a>
   <a href="https://github.com/nipy/nibabel/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/nipy--nibabel-compact-dark-3cf31558d3b0.svg" />
-    <img src="./assets/contributions/nipy--nibabel-compact-light-27bba7e2dc03.svg" width="250" alt="nipy/nibabel — Raise PARRECError for an image information line with too few values Merged: #1573, #1574. 809 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/nipy--nibabel-compact-dark-76ffa76ce337.svg" />
+    <img src="./assets/contributions/nipy--nibabel-compact-light-1044107bee91.svg" width="250" alt="nipy/nibabel — Raise PARRECError for an image information line with too few values Merged: #1573, #1574. 810 stars." />
   </picture>
   </a>
   <a href="https://github.com/mathandy/svgpathtools/pull/253">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mathandy--svgpathtools-compact-dark-6469f9193a9f.svg" />
-    <img src="./assets/contributions/mathandy--svgpathtools-compact-light-b977e3c05735.svg" width="250" alt="mathandy/svgpathtools — Read SVG paths without path data without aborting the document. Merged: #253. 643 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mathandy--svgpathtools-compact-dark-d99b8f620781.svg" />
+    <img src="./assets/contributions/mathandy--svgpathtools-compact-light-98f728ddec05.svg" width="250" alt="mathandy/svgpathtools — Read SVG paths without path data without aborting the document. Merged: #253. 644 stars." />
   </picture>
   </a>
   <a href="https://github.com/dranjan/python-plyfile/pull/91">
@@ -147,8 +153,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/oras-project/oras-go/pull/1697">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/oras-project--oras-go-compact-dark-4484058614a5.svg" />
-    <img src="./assets/contributions/oras-project--oras-go-compact-light-0862f5facef8.svg" width="250" alt="oras-project/oras-go — fix(remote): preserve IPv6 brackets in blob upload locations Merged: #1697. 303 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/oras-project--oras-go-compact-dark-f921a2307e74.svg" />
+    <img src="./assets/contributions/oras-project--oras-go-compact-light-4327183a2633.svg" width="250" alt="oras-project/oras-go — fix(remote): preserve IPv6 brackets in blob upload locations Merged: #1697. 305 stars." />
   </picture>
   </a>
   <a href="https://github.com/pycollada/pycollada/pull/165">
@@ -219,20 +225,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/whut09/Awesome-AI-Engineering-Agents/pull/2">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/whut09--awesome-ai-engineering-agents-compact-dark-c0701dd45294.svg" />
-    <img src="./assets/contributions/whut09--awesome-ai-engineering-agents-compact-light-ecae22cdb361.svg" width="250" alt="whut09/Awesome-AI-Engineering-Agents — Contribute the SolidWorks GPT Plugin to the CAD agent catalog. Merged: #2. 10 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/whut09--awesome-ai-engineering-agents-compact-dark-b9b483bd1ee9.svg" />
+    <img src="./assets/contributions/whut09--awesome-ai-engineering-agents-compact-light-3270b1148c1b.svg" width="250" alt="whut09/Awesome-AI-Engineering-Agents — Contribute the SolidWorks GPT Plugin to the CAD agent catalog. Merged: #2. 11 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/PicadoLabs/build-with-ai/pull/175">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/picadolabs--build-with-ai-compact-dark-e43db039a7ad.svg" />
+    <img src="./assets/contributions/picadolabs--build-with-ai-compact-light-ebf8b4c00010.svg" width="250" alt="PicadoLabs/build-with-ai — fix(templates): resolve custom templates in the requested workspace Merged: #175. 11 stars." />
   </picture>
   </a>
   <a href="https://github.com/oscarbol09/jvm-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/oscarbol09--jvm-mcp-compact-dark-02a962da2a73.svg" />
     <img src="./assets/contributions/oscarbol09--jvm-mcp-compact-light-16c09087640f.svg" width="250" alt="oscarbol09/jvm-mcp — fix(core): serialize paths as JSON strings Merged: #96, #228. 10 stars." />
-  </picture>
-  </a>
-  <a href="https://github.com/PicadoLabs/build-with-ai/pull/175">
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/picadolabs--build-with-ai-compact-dark-963944a4541f.svg" />
-    <img src="./assets/contributions/picadolabs--build-with-ai-compact-light-aa2d87dad537.svg" width="250" alt="PicadoLabs/build-with-ai — fix(templates): resolve custom templates in the requested workspace Merged: #175. 9 stars." />
   </picture>
   </a>
   <a href="https://github.com/Elysium-Labs-EU/eos/pull/344">
