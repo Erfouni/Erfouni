@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91961
+      "stars": 91964
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84044
+      "stars": 84108
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 15938
+      "stars": 16103
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10335
+      "stars": 10334
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5358
+      "stars": 5361
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4053
+      "stars": 4061
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3751
+      "stars": 3755
     },
     {
       "repo": "cantools/cantools",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2344
+      "stars": 2345
     },
     {
       "repo": "pydicom/pydicom",
@@ -129,7 +129,7 @@
           "title": "perf(termwidth): reduce allocations when cutting and wrapping text"
         }
       ],
-      "stars": 1781
+      "stars": 1789
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -139,7 +139,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1663
+      "stars": 1664
     },
     {
       "repo": "mozman/ezdxf",
@@ -153,7 +153,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1576
+      "stars": 1580
     },
     {
       "repo": "nipy/nibabel",
@@ -167,7 +167,7 @@
           "title": "Raise PARRECError for an image information line with too few values"
         }
       ],
-      "stars": 810
+      "stars": 811
     },
     {
       "repo": "mathandy/svgpathtools",
