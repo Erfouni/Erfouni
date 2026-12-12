@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91964
+      "stars": 91932
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84108
+      "stars": 84141
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 16103
+      "stars": 16234
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4061
+      "stars": 4078
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3755
+      "stars": 3756
     },
     {
       "repo": "cantools/cantools",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2345
+      "stars": 2346
     },
     {
       "repo": "pydicom/pydicom",
@@ -101,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2246
+      "stars": 2247
     },
     {
       "repo": "erocarrera/pefile",
@@ -129,7 +129,7 @@
           "title": "perf(termwidth): reduce allocations when cutting and wrapping text"
         }
       ],
-      "stars": 1789
+      "stars": 1798
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -139,7 +139,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1664
+      "stars": 1666
     },
     {
       "repo": "mozman/ezdxf",
@@ -153,7 +153,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1580
+      "stars": 1581
     },
     {
       "repo": "nipy/nibabel",
