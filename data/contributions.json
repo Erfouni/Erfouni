@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91932
+      "stars": 91937
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84141
+      "stars": 84184
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 16234
+      "stars": 16351
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4078
+      "stars": 4089
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3756
+      "stars": 3758
     },
     {
       "repo": "cantools/cantools",
@@ -101,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2247
+      "stars": 2248
     },
     {
       "repo": "erocarrera/pefile",
@@ -127,9 +127,13 @@
         {
           "number": 6551,
           "title": "perf(termwidth): reduce allocations when cutting and wrapping text"
+        },
+        {
+          "number": 6591,
+          "title": "Fix numeric parser bounds and Unicode stderr truncation"
         }
       ],
-      "stars": 1798
+      "stars": 1819
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -139,7 +143,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1666
+      "stars": 1668
     },
     {
       "repo": "mozman/ezdxf",
@@ -323,7 +327,7 @@
           "title": "refactor(memory-reference-resolver): centralize metadata query resolution"
         }
       ],
-      "stars": 45
+      "stars": 46
     },
     {
       "repo": "gopherium/gouncer",
