@@ -30,8 +30,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
 <a href="https://github.com/search?q=author%3AErfouni+is%3Apr+is%3Amerged+-user%3AErfouni&type=pullrequests">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-3f569a6ac518.svg" />
-    <img src="./assets/contributions/impact-compact-light-bba91e3c5e8f.svg" width="758" alt="Open Source Impact — 43 external projects, 70 merged pull requests" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-69cac0640d4a.svg" />
+    <img src="./assets/contributions/impact-compact-light-74e3051e9fa6.svg" width="758" alt="Open Source Impact — 46 external projects, 73 merged pull requests" />
   </picture>
 </a>
 </p>
@@ -45,38 +45,38 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-e87d68af90a3.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-4cb92a3ea25a.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,330 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-93864b6a153d.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-6e9f6aeb14d3.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,399 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-2aee016a6681.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-0b9a45a502bb.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 16,752 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-73f7a0ac481d.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-79d990197996.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 16,873 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/py-pdf--pypdf-compact-dark-016a2702c643.svg" />
-    <img src="./assets/contributions/py-pdf--pypdf-compact-light-5d6b9a7216c6.svg" width="250" alt="py-pdf/pypdf — ROB: Give a clear error for an out-of-range XMP date Merged: #4199, #4201. 10,335 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/py-pdf--pypdf-compact-dark-c2a8ff362133.svg" />
+    <img src="./assets/contributions/py-pdf--pypdf-compact-light-719e82ae64e8.svg" width="250" alt="py-pdf/pypdf — ROB: Give a clear error for an out-of-range XMP date Merged: #4199, #4201. 10,336 stars." />
   </picture>
   </a>
   <a href="https://github.com/fonttools/fonttools/pull/4254">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-adf50b0d1095.svg" />
-    <img src="./assets/contributions/fonttools--fonttools-compact-light-7fcff1cd204e.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,364 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/fonttools--fonttools-compact-dark-b3a8f3c249e8.svg" />
+    <img src="./assets/contributions/fonttools--fonttools-compact-light-a04c5990ee46.svg" width="250" alt="fonttools/fonttools — Explain truncated SVG commands with a useful validation error. Merged: #4254. 5,366 stars." />
   </picture>
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-af606d42ed69.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-ed0bd23bf0be.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,124 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-7754ddcaf756.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-3d4d011907b4.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,132 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-15e3e2dcd38a.svg" />
-    <img src="./assets/contributions/mikedh--trimesh-compact-light-363daed11d6d.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,761 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-e33ede0eb3a2.svg" />
+    <img src="./assets/contributions/mikedh--trimesh-compact-light-25baabdae8ff.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,763 stars." />
   </picture>
   </a>
   <a href="https://github.com/cantools/cantools/pull/857">
@@ -87,14 +87,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/pydicom/pydicom/pull/2394">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/pydicom--pydicom-compact-dark-cf7302630f38.svg" />
-    <img src="./assets/contributions/pydicom--pydicom-compact-light-11a61c2f0998.svg" width="250" alt="pydicom/pydicom — Raise EOFError, not struct.error, for a file cut inside an element length Merged: #2394. 2,248 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/pydicom--pydicom-compact-dark-1fe731b8036c.svg" />
+    <img src="./assets/contributions/pydicom--pydicom-compact-light-7574ac4ae7f9.svg" width="250" alt="pydicom/pydicom — Raise EOFError, not struct.error, for a file cut inside an element length Merged: #2394. 2,249 stars." />
   </picture>
   </a>
 </p>
 
 <details>
-<summary>Show 34 more projects</summary>
+<summary>Show 37 more projects</summary>
 
 <p align="center">
   <a href="https://github.com/erocarrera/pefile/pull/633">
@@ -105,20 +105,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-4b733113f4a0.svg" />
-    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-da16f76cf680.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,888 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-2d3ebd25074c.svg" />
+    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-10b68fb9059e.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,907 stars." />
   </picture>
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-7d41987b5edc.svg" />
-    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-0983c0d4bbc7.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,680 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-4be97ed626ed.svg" />
+    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-4e76014eeb9c.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,685 stars." />
   </picture>
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-6e51774ea433.svg" />
-    <img src="./assets/contributions/mozman--ezdxf-compact-light-5a7f2b725ae3.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,584 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-96e5ee969dd9.svg" />
+    <img src="./assets/contributions/mozman--ezdxf-compact-light-cc811296674e.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,586 stars." />
   </picture>
   </a>
   <a href="https://github.com/nipy/nibabel/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -177,8 +177,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/Avenx-JS/avenx-js/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/avenx-js--avenx-js-compact-dark-6e1bbcef433e.svg" />
-    <img src="./assets/contributions/avenx-js--avenx-js-compact-light-52b8d451bb20.svg" width="250" alt="Avenx-JS/avenx-js — fix(runtime): run SFC transition hooks  Merged: #1506, #1544, #1545. 85 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/avenx-js--avenx-js-compact-dark-4ffe9b5c2f89.svg" />
+    <img src="./assets/contributions/avenx-js--avenx-js-compact-light-63e2a8169726.svg" width="250" alt="Avenx-JS/avenx-js — fix(runtime): run SFC transition hooks  Merged: #1506, #1544, #1545. 83 stars." />
   </picture>
   </a>
   <a href="https://github.com/8f4e/8f4e/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -191,6 +191,12 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/gopherium--gouncer-compact-dark-ca609c29a147.svg" />
     <img src="./assets/contributions/gopherium--gouncer-compact-light-ba903448f2fc.svg" width="250" alt="gopherium/gouncer — fix(gouncer): clean account names before validation Merged: #105. 42 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/Podiom/Podiom/pull/501">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/podiom--podiom-compact-dark-a6194418b4f2.svg" />
+    <img src="./assets/contributions/podiom--podiom-compact-light-e5e12103d54c.svg" width="250" alt="Podiom/Podiom — fix(core): preserve project metadata on incomplete analysis Merged: #501. 27 stars." />
   </picture>
   </a>
   <a href="https://github.com/CallMeJones/blender-agent-bridge/pull/7">
@@ -283,6 +289,12 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <img src="./assets/contributions/layer8labs8--quantpreflight-compact-light-306d2068551e.svg" width="250" alt="layer8labs8/quantpreflight — fix: count global layers in hybrid KV-cache estimates Merged: #18. 1 stars." />
   </picture>
   </a>
+  <a href="https://github.com/openpak/np-community/pull/2">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/openpak--np-community-compact-dark-5862224a8d52.svg" />
+    <img src="./assets/contributions/openpak--np-community-compact-light-b2dc656d9442.svg" width="250" alt="openpak/np-community — Pace chat follower retries after temporary delivery failures Merged: #2. 1 stars." />
+  </picture>
+  </a>
   <a href="https://github.com/Sh1n1230/SpotifyEmbedded/pull/384">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/sh1n1230--spotifyembedded-compact-dark-8eeb9e187a56.svg" />
@@ -299,6 +311,12 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/nyactl--dok-for-confluence-compact-dark-9ff4a9197ad4.svg" />
     <img src="./assets/contributions/nyactl--dok-for-confluence-compact-light-6b6b74e1d1ba.svg" width="250" alt="nyactl/dok-for-confluence — fix(core): decode search excerpts before redaction Merged: #22. 0 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/openpak/wfc-gpsp/pull/2">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/openpak--wfc-gpsp-compact-dark-24a3915c0ab4.svg" />
+    <img src="./assets/contributions/openpak--wfc-gpsp-compact-light-cd830a33c9b6.svg" width="250" alt="openpak/wfc-gpsp — Handle split GameSpy requests across TCP reads Merged: #2. 0 stars." />
   </picture>
   </a>
 </p>
