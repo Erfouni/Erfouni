@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91958
+      "stars": 91974
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84436
+      "stars": 84479
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 16958
+      "stars": 17074
     },
     {
       "repo": "py-pdf/pypdf",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5365
+      "stars": 5366
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4141
+      "stars": 4150
     },
     {
       "repo": "mikedh/trimesh",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2345
+      "stars": 2346
     },
     {
       "repo": "pydicom/pydicom",
@@ -111,7 +111,7 @@
           "title": "Fix crash when the dynamic relocation table header is cut short"
         }
       ],
-      "stars": 2094
+      "stars": 2095
     },
     {
       "repo": "vshulcz/deja-vu",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1922
+      "stars": 1926
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1691
+      "stars": 1692
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1587
+      "stars": 1588
     },
     {
       "repo": "nipy/nibabel",
@@ -241,7 +241,17 @@
           "title": "fix(remote): preserve IPv6 brackets in blob upload locations"
         }
       ],
-      "stars": 306
+      "stars": 307
+    },
+    {
+      "repo": "EschatiaLabs/localdive",
+      "prs": [
+        {
+          "number": 40,
+          "title": "fix(agent): observe again after typing"
+        }
+      ],
+      "stars": 293
     },
     {
       "repo": "pycollada/pycollada",
@@ -269,7 +279,7 @@
           "title": "Clarify when long jump updates take the site down."
         }
       ],
-      "stars": 208
+      "stars": 207
     },
     {
       "repo": "ryanrosello-og/playwright-slack-report",
