@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91983
+      "stars": 91986
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84578
+      "stars": 84603
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17245
+      "stars": 17271
     },
     {
       "repo": "py-pdf/pypdf",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5366
+      "stars": 5367
     },
     {
       "repo": "build123d/build123d",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3768
+      "stars": 3769
     },
     {
       "repo": "cantools/cantools",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2346
+      "stars": 2347
     },
     {
       "repo": "pydicom/pydicom",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1696
+      "stars": 1697
     },
     {
       "repo": "mozman/ezdxf",
@@ -209,7 +209,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 385
+      "stars": 392
     },
     {
       "repo": "eea/odfpy",
