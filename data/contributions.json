@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91972
+      "stars": 91973
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84520
+      "stars": 84533
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17111
+      "stars": 17154
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4151
+      "stars": 4153
     },
     {
       "repo": "mikedh/trimesh",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1930
+      "stars": 1933
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1692
+      "stars": 1693
     },
     {
       "repo": "mozman/ezdxf",
@@ -216,6 +216,16 @@
       "stars": 368
     },
     {
+      "repo": "EschatiaLabs/localdive",
+      "prs": [
+        {
+          "number": 40,
+          "title": "fix(agent): observe again after typing"
+        }
+      ],
+      "stars": 339
+    },
+    {
       "repo": "flint-fyi/flint",
       "prs": [
         {
@@ -232,16 +242,6 @@
         }
       ],
       "stars": 319
-    },
-    {
-      "repo": "EschatiaLabs/localdive",
-      "prs": [
-        {
-          "number": 40,
-          "title": "fix(agent): observe again after typing"
-        }
-      ],
-      "stars": 314
     },
     {
       "repo": "oras-project/oras-go",
@@ -356,6 +356,16 @@
         }
       ],
       "stars": 42
+    },
+    {
+      "repo": "PHclaw/agentflow",
+      "prs": [
+        {
+          "number": 115,
+          "title": "fix(backend): stabilize relative SQLite database paths"
+        }
+      ],
+      "stars": 38
     },
     {
       "repo": "Podiom/Podiom",
@@ -480,16 +490,6 @@
       "stars": 2
     },
     {
-      "repo": "Logixia/logixia",
-      "prs": [
-        {
-          "number": 50,
-          "title": "fix(middleware): apply Fastify logging hooks to parent routes"
-        }
-      ],
-      "stars": 2
-    },
-    {
       "repo": "yangflow/oriel",
       "prs": [
         {
@@ -525,6 +525,16 @@
         {
           "number": 18,
           "title": "fix: count global layers in hybrid KV-cache estimates"
+        }
+      ],
+      "stars": 1
+    },
+    {
+      "repo": "Logixia/logixia",
+      "prs": [
+        {
+          "number": 50,
+          "title": "fix(middleware): apply Fastify logging hooks to parent routes"
         }
       ],
       "stars": 1
