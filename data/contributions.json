@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91980
+      "stars": 91983
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84555
+      "stars": 84578
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17207
+      "stars": 17245
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10336
+      "stars": 10337
     },
     {
       "repo": "fonttools/fonttools",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4157
+      "stars": 4159
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3767
+      "stars": 3768
     },
     {
       "repo": "cantools/cantools",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1938
+      "stars": 1940
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1695
+      "stars": 1696
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1590
+      "stars": 1591
     },
     {
       "repo": "nipy/nibabel",
@@ -209,7 +209,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 369
+      "stars": 385
     },
     {
       "repo": "eea/odfpy",
