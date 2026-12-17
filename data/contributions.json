@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91974
+      "stars": 91972
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84479
+      "stars": 84520
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17074
+      "stars": 17111
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10336
+      "stars": 10335
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5366
+      "stars": 5365
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4150
+      "stars": 4151
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3764
+      "stars": 3765
     },
     {
       "repo": "cantools/cantools",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1926
+      "stars": 1930
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1588
+      "stars": 1590
     },
     {
       "repo": "nipy/nibabel",
@@ -234,6 +234,16 @@
       "stars": 319
     },
     {
+      "repo": "EschatiaLabs/localdive",
+      "prs": [
+        {
+          "number": 40,
+          "title": "fix(agent): observe again after typing"
+        }
+      ],
+      "stars": 314
+    },
+    {
       "repo": "oras-project/oras-go",
       "prs": [
         {
@@ -242,16 +252,6 @@
         }
       ],
       "stars": 307
-    },
-    {
-      "repo": "EschatiaLabs/localdive",
-      "prs": [
-        {
-          "number": 40,
-          "title": "fix(agent): observe again after typing"
-        }
-      ],
-      "stars": 293
     },
     {
       "repo": "pycollada/pycollada",
