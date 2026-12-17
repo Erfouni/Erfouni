@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 91973
+      "stars": 91980
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84533
+      "stars": 84555
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17154
+      "stars": 17207
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10335
+      "stars": 10336
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5365
+      "stars": 5366
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4153
+      "stars": 4157
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3765
+      "stars": 3767
     },
     {
       "repo": "cantools/cantools",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1933
+      "stars": 1938
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1693
+      "stars": 1695
     },
     {
       "repo": "mozman/ezdxf",
@@ -202,6 +202,16 @@
       "stars": 515
     },
     {
+      "repo": "EschatiaLabs/localdive",
+      "prs": [
+        {
+          "number": 40,
+          "title": "fix(agent): observe again after typing"
+        }
+      ],
+      "stars": 369
+    },
+    {
       "repo": "eea/odfpy",
       "prs": [
         {
@@ -214,16 +224,6 @@
         }
       ],
       "stars": 368
-    },
-    {
-      "repo": "EschatiaLabs/localdive",
-      "prs": [
-        {
-          "number": 40,
-          "title": "fix(agent): observe again after typing"
-        }
-      ],
-      "stars": 339
     },
     {
       "repo": "flint-fyi/flint",
@@ -289,7 +289,7 @@
           "title": "Handle run failures in the simple custom layout"
         }
       ],
-      "stars": 151
+      "stars": 152
     },
     {
       "repo": "Avenx-JS/avenx-js",
