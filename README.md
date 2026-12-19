@@ -30,8 +30,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
 <a href="https://github.com/search?q=author%3AErfouni+is%3Apr+is%3Amerged+-user%3AErfouni&type=pullrequests">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-e02b12111cc9.svg" />
-    <img src="./assets/contributions/impact-compact-light-f3dcef7e25a7.svg" width="758" alt="Open Source Impact — 48 external projects, 75 merged pull requests" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-760d344284e4.svg" />
+    <img src="./assets/contributions/impact-compact-light-0d4b1aa8f36a.svg" width="758" alt="Open Source Impact — 49 external projects, 77 merged pull requests" />
   </picture>
 </a>
 </p>
@@ -39,20 +39,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-05a4f0ee414f.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-1f0911ae1674.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,000 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-449a7f3eb387.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-aba82d1c6a43.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,004 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-aaae0e61d5db.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-5a11a4dbff83.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,724 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-f7b1fc5a942d.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-40187538e8a5.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,743 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-64e35ac4506c.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-bf77429f986a.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 17,531 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-5cbc24b028ff.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-8b72e5e9abea.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 17,571 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -69,14 +69,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-c3e4e5d97352.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-a63398136000.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,190 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-053c4b43c93b.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-c998e7a540c9.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,195 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-7facf45fdc8c.svg" />
-    <img src="./assets/contributions/mikedh--trimesh-compact-light-b156b7da25ad.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,776 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-fc1c9df7ee88.svg" />
+    <img src="./assets/contributions/mikedh--trimesh-compact-light-282c49458964.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,777 stars." />
   </picture>
   </a>
   <a href="https://github.com/cantools/cantools/pull/857">
@@ -94,7 +94,7 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 </p>
 
 <details>
-<summary>Show 39 more projects</summary>
+<summary>Show 40 more projects</summary>
 
 <p align="center">
   <a href="https://github.com/erocarrera/pefile/pull/633">
@@ -111,8 +111,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-65e639fb6137.svg" />
-    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-c10305beec43.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,701 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-5a73fdf68e28.svg" />
+    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-5f28080ff053.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,702 stars." />
   </picture>
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -141,8 +141,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/EschatiaLabs/localdive/pull/40">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-2f34a481781d.svg" />
-    <img src="./assets/contributions/eschatialabs--localdive-compact-light-82380b786847.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 431 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-b95d1f80123c.svg" />
+    <img src="./assets/contributions/eschatialabs--localdive-compact-light-f3d830cf6a11.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 440 stars." />
   </picture>
   </a>
   <a href="https://github.com/eea/odfpy/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -235,6 +235,12 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <img src="./assets/contributions/bistadinesh03--critique-compact-light-33457ca2d194.svg" width="250" alt="BistaDinesh03/critique — fix(auth): honor configured session lifetime Merged: #89. 19 stars." />
   </picture>
   </a>
+  <a href="https://github.com/PicadoLabs/build-with-ai/pull/175">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/picadolabs--build-with-ai-compact-dark-a42553d5c12e.svg" />
+    <img src="./assets/contributions/picadolabs--build-with-ai-compact-light-2e9ec9630eea.svg" width="250" alt="PicadoLabs/build-with-ai — fix(templates): resolve custom templates in the requested workspace Merged: #175. 13 stars." />
+  </picture>
+  </a>
   <a href="https://github.com/whut09/Awesome-AI-Engineering-Agents/pull/2">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/whut09--awesome-ai-engineering-agents-compact-dark-20d88d663fd1.svg" />
@@ -245,12 +251,6 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/alessioricco--certo-compact-dark-37e50dd29842.svg" />
     <img src="./assets/contributions/alessioricco--certo-compact-light-f03e8a1b385d.svg" width="250" alt="alessioricco/Certo — Fix the remaining Windows test-suite failures Merged: #8, #29. 12 stars." />
-  </picture>
-  </a>
-  <a href="https://github.com/PicadoLabs/build-with-ai/pull/175">
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/picadolabs--build-with-ai-compact-dark-b61f3a8fa3a0.svg" />
-    <img src="./assets/contributions/picadolabs--build-with-ai-compact-light-6e920449027e.svg" width="250" alt="PicadoLabs/build-with-ai — fix(templates): resolve custom templates in the requested workspace Merged: #175. 12 stars." />
   </picture>
   </a>
   <a href="https://github.com/oscarbol09/jvm-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -317,6 +317,12 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/debilla--peek-compact-dark-a8c463ebb6a1.svg" />
     <img src="./assets/contributions/debilla--peek-compact-light-30e1a8d3d3e2.svg" width="250" alt="deBilla/peek — Fix Windows preview cleanup for stale browser PIDs Merged: #9. 0 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/ElDShell/static-malware-analyzer/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eldshell--static-malware-analyzer-compact-dark-f33b28caaf73.svg" />
+    <img src="./assets/contributions/eldshell--static-malware-analyzer-compact-light-9a3c39c7b6f5.svg" width="250" alt="ElDShell/static-malware-analyzer — Stream string extraction with bounded reads Merged: #15, #16. 0 stars." />
   </picture>
   </a>
   <a href="https://github.com/nyactl/dok-for-confluence/pull/22">

@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92000
+      "stars": 92004
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84724
+      "stars": 84743
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17531
+      "stars": 17571
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4190
+      "stars": 4195
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3776
+      "stars": 3777
     },
     {
       "repo": "cantools/cantools",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1701
+      "stars": 1702
     },
     {
       "repo": "mozman/ezdxf",
@@ -209,7 +209,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 431
+      "stars": 440
     },
     {
       "repo": "eea/odfpy",
@@ -422,6 +422,16 @@
       "stars": 19
     },
     {
+      "repo": "PicadoLabs/build-with-ai",
+      "prs": [
+        {
+          "number": 175,
+          "title": "fix(templates): resolve custom templates in the requested workspace"
+        }
+      ],
+      "stars": 13
+    },
+    {
       "repo": "whut09/Awesome-AI-Engineering-Agents",
       "prs": [
         {
@@ -441,16 +451,6 @@
         {
           "number": 29,
           "title": "Fix the remaining Windows test-suite failures"
-        }
-      ],
-      "stars": 12
-    },
-    {
-      "repo": "PicadoLabs/build-with-ai",
-      "prs": [
-        {
-          "number": 175,
-          "title": "fix(templates): resolve custom templates in the requested workspace"
         }
       ],
       "stars": 12
@@ -565,6 +565,20 @@
         {
           "number": 9,
           "title": "Fix Windows preview cleanup for stale browser PIDs"
+        }
+      ],
+      "stars": 0
+    },
+    {
+      "repo": "ElDShell/static-malware-analyzer",
+      "prs": [
+        {
+          "number": 15,
+          "title": "Preserve URL queries without a path"
+        },
+        {
+          "number": 16,
+          "title": "Stream string extraction with bounded reads"
         }
       ],
       "stars": 0
