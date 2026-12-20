@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92005
+      "stars": 92006
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84762
+      "stars": 84772
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17608
+      "stars": 17623
     },
     {
       "repo": "py-pdf/pypdf",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2348
+      "stars": 2349
     },
     {
       "repo": "pydicom/pydicom",
@@ -209,7 +209,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 474
+      "stars": 483
     },
     {
       "repo": "eea/odfpy",
@@ -307,7 +307,7 @@
           "title": "fix(runtime): run SFC transition hooks"
         }
       ],
-      "stars": 83
+      "stars": 84
     },
     {
       "repo": "8f4e/8f4e",
