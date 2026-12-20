@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84783
+      "stars": 84803
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17657
+      "stars": 17696
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4201
+      "stars": 4203
     },
     {
       "repo": "mikedh/trimesh",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2349
+      "stars": 2350
     },
     {
       "repo": "pydicom/pydicom",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1955
+      "stars": 1957
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1704
+      "stars": 1705
     },
     {
       "repo": "mozman/ezdxf",
@@ -192,6 +192,16 @@
       "stars": 644
     },
     {
+      "repo": "EschatiaLabs/localdive",
+      "prs": [
+        {
+          "number": 40,
+          "title": "fix(agent): observe again after typing"
+        }
+      ],
+      "stars": 522
+    },
+    {
       "repo": "dranjan/python-plyfile",
       "prs": [
         {
@@ -200,16 +210,6 @@
         }
       ],
       "stars": 515
-    },
-    {
-      "repo": "EschatiaLabs/localdive",
-      "prs": [
-        {
-          "number": 40,
-          "title": "fix(agent): observe again after typing"
-        }
-      ],
-      "stars": 510
     },
     {
       "repo": "eea/odfpy",
@@ -307,7 +307,7 @@
           "title": "fix(runtime): run SFC transition hooks"
         }
       ],
-      "stars": 84
+      "stars": 85
     },
     {
       "repo": "8f4e/8f4e",
@@ -365,7 +365,7 @@
           "title": "fix(backend): stabilize relative SQLite database paths"
         }
       ],
-      "stars": 38
+      "stars": 39
     },
     {
       "repo": "Podiom/Podiom",
