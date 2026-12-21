@@ -39,20 +39,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-2e3e9b05ca57.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-1e1cc9690f9d.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,012 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-ec57f85d232c.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-e35eb7d79397.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,017 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-b98ac313094d.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-b7ea0e465ece.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,843 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-3cf92a144f98.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-c2577b501be0.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,873 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-fa305e5f42a5.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-d48f604451da.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 17,783 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-7e1c900feea6.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-98f1901ac1a5.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 17,839 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -69,14 +69,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-35675c02b6c8.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-41d7e6c2b24a.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,214 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-15eec5f48946.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-da70016edfb0.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,220 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-b381ec78bbe3.svg" />
-    <img src="./assets/contributions/mikedh--trimesh-compact-light-b8d5730a125f.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,779 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-f303642bd2f9.svg" />
+    <img src="./assets/contributions/mikedh--trimesh-compact-light-9fc42c8975e5.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,780 stars." />
   </picture>
   </a>
   <a href="https://github.com/cantools/cantools/pull/857">
@@ -105,14 +105,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-db08cc7fd89d.svg" />
-    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-bb583b7a55ff.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,959 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-a415132355e5.svg" />
+    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-198c6b683d84.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,964 stars." />
   </picture>
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-319ff8773b50.svg" />
-    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-6870eb420dc3.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,708 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-1c87e56e95b5.svg" />
+    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-525947c296b2.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,711 stars." />
   </picture>
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -135,8 +135,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/EschatiaLabs/localdive/pull/40">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-a4cbc79df731.svg" />
-    <img src="./assets/contributions/eschatialabs--localdive-compact-light-476f637a5258.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 545 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-696bb55e5a22.svg" />
+    <img src="./assets/contributions/eschatialabs--localdive-compact-light-ef70bf106540.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 555 stars." />
   </picture>
   </a>
   <a href="https://github.com/dranjan/python-plyfile/pull/91">
@@ -201,8 +201,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/PHclaw/agentflow/pull/115">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/phclaw--agentflow-compact-dark-3279afa93c8f.svg" />
-    <img src="./assets/contributions/phclaw--agentflow-compact-light-8710903b2fe3.svg" width="250" alt="PHclaw/agentflow — fix(backend): stabilize relative SQLite database paths Merged: #115. 39 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/phclaw--agentflow-compact-dark-3cb47e61da47.svg" />
+    <img src="./assets/contributions/phclaw--agentflow-compact-light-9a927ee5e019.svg" width="250" alt="PHclaw/agentflow — fix(backend): stabilize relative SQLite database paths Merged: #115. 40 stars." />
   </picture>
   </a>
   <a href="https://github.com/Podiom/Podiom/pull/501">
@@ -213,8 +213,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/CallMeJones/blender-agent-bridge/pull/7">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/callmejones--blender-agent-bridge-compact-dark-570275da38d4.svg" />
-    <img src="./assets/contributions/callmejones--blender-agent-bridge-compact-light-0305ac41b2f1.svg" width="250" alt="CallMeJones/blender-agent-bridge — Add a deterministic tool-registry summary for review and diagnostics. Merged: #7. 26 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/callmejones--blender-agent-bridge-compact-dark-cc4e13731446.svg" />
+    <img src="./assets/contributions/callmejones--blender-agent-bridge-compact-light-1164f1697d7e.svg" width="250" alt="CallMeJones/blender-agent-bridge — Add a deterministic tool-registry summary for review and diagnostics. Merged: #7. 27 stars." />
   </picture>
   </a>
   <a href="https://github.com/GustavoBaranda/chatflow-agent/pull/95">
@@ -223,16 +223,16 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <img src="./assets/contributions/gustavobaranda--chatflow-agent-compact-light-8f6628397a3b.svg" width="250" alt="GustavoBaranda/chatflow-agent — fix(runner): persist metadata updates on every turn Merged: #95. 25 stars." />
   </picture>
   </a>
+  <a href="https://github.com/BistaDinesh03/critique/pull/89">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/bistadinesh03--critique-compact-dark-a9dc300e79e2.svg" />
+    <img src="./assets/contributions/bistadinesh03--critique-compact-light-421a3a786baa.svg" width="250" alt="BistaDinesh03/critique — fix(auth): honor configured session lifetime Merged: #89. 20 stars." />
+  </picture>
+  </a>
   <a href="https://github.com/rajfirke/provena/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/rajfirke--provena-compact-dark-acf68f0b8572.svg" />
     <img src="./assets/contributions/rajfirke--provena-compact-light-1847ae4501f6.svg" width="250" alt="rajfirke/provena — fix: normalize query timestamp bounds to UTC Merged: #235, #245. 20 stars." />
-  </picture>
-  </a>
-  <a href="https://github.com/BistaDinesh03/critique/pull/89">
-    <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/bistadinesh03--critique-compact-dark-9c62d1c6aed0.svg" />
-    <img src="./assets/contributions/bistadinesh03--critique-compact-light-33457ca2d194.svg" width="250" alt="BistaDinesh03/critique — fix(auth): honor configured session lifetime Merged: #89. 19 stars." />
   </picture>
   </a>
   <a href="https://github.com/PicadoLabs/build-with-ai/pull/175">

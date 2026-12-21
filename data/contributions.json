@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92012
+      "stars": 92017
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84843
+      "stars": 84873
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17783
+      "stars": 17839
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4214
+      "stars": 4220
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3779
+      "stars": 3780
     },
     {
       "repo": "cantools/cantools",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1959
+      "stars": 1964
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1708
+      "stars": 1711
     },
     {
       "repo": "mozman/ezdxf",
@@ -199,7 +199,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 545
+      "stars": 555
     },
     {
       "repo": "dranjan/python-plyfile",
@@ -365,7 +365,7 @@
           "title": "fix(backend): stabilize relative SQLite database paths"
         }
       ],
-      "stars": 39
+      "stars": 40
     },
     {
       "repo": "Podiom/Podiom",
@@ -385,7 +385,7 @@
           "title": "Add deterministic registry summary report"
         }
       ],
-      "stars": 26
+      "stars": 27
     },
     {
       "repo": "GustavoBaranda/chatflow-agent",
@@ -396,6 +396,16 @@
         }
       ],
       "stars": 25
+    },
+    {
+      "repo": "BistaDinesh03/critique",
+      "prs": [
+        {
+          "number": 89,
+          "title": "fix(auth): honor configured session lifetime"
+        }
+      ],
+      "stars": 20
     },
     {
       "repo": "rajfirke/provena",
@@ -410,16 +420,6 @@
         }
       ],
       "stars": 20
-    },
-    {
-      "repo": "BistaDinesh03/critique",
-      "prs": [
-        {
-          "number": 89,
-          "title": "fix(auth): honor configured session lifetime"
-        }
-      ],
-      "stars": 19
     },
     {
       "repo": "PicadoLabs/build-with-ai",
