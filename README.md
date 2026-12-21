@@ -45,14 +45,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-d5f52e749320.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-1265bc239a3c.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,831 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-b98ac313094d.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-b7ea0e465ece.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 84,843 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-1a5e08d2f087.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-c6e6418b28ee.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 17,744 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-fa305e5f42a5.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-d48f604451da.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 17,783 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -69,8 +69,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-d2beea73a719.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-c42db91c55d9.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,211 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-35675c02b6c8.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-41d7e6c2b24a.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,214 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
@@ -105,8 +105,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-bc8dca8f3284.svg" />
-    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-621ac4e67e23.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,958 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-db08cc7fd89d.svg" />
+    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-bb583b7a55ff.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,959 stars." />
   </picture>
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
@@ -117,8 +117,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-62eb7d4030b8.svg" />
-    <img src="./assets/contributions/mozman--ezdxf-compact-light-a3730b805d7b.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,594 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-f3f5ff19c18c.svg" />
+    <img src="./assets/contributions/mozman--ezdxf-compact-light-ebd085505299.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,597 stars." />
   </picture>
   </a>
   <a href="https://github.com/nipy/nibabel/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -135,8 +135,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/EschatiaLabs/localdive/pull/40">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-5a93e599a9c2.svg" />
-    <img src="./assets/contributions/eschatialabs--localdive-compact-light-b870c62a3166.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 538 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-a4cbc79df731.svg" />
+    <img src="./assets/contributions/eschatialabs--localdive-compact-light-476f637a5258.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 545 stars." />
   </picture>
   </a>
   <a href="https://github.com/dranjan/python-plyfile/pull/91">
@@ -207,8 +207,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/Podiom/Podiom/pull/501">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/podiom--podiom-compact-dark-a6194418b4f2.svg" />
-    <img src="./assets/contributions/podiom--podiom-compact-light-e5e12103d54c.svg" width="250" alt="Podiom/Podiom — fix(core): preserve project metadata on incomplete analysis Merged: #501. 27 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/podiom--podiom-compact-dark-aef6213c1011.svg" />
+    <img src="./assets/contributions/podiom--podiom-compact-light-3bc5a5773306.svg" width="250" alt="Podiom/Podiom — fix(core): preserve project metadata on incomplete analysis Merged: #501. 28 stars." />
   </picture>
   </a>
   <a href="https://github.com/CallMeJones/blender-agent-bridge/pull/7">

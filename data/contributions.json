@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84831
+      "stars": 84843
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17744
+      "stars": 17783
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4211
+      "stars": 4214
     },
     {
       "repo": "mikedh/trimesh",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1958
+      "stars": 1959
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1594
+      "stars": 1597
     },
     {
       "repo": "nipy/nibabel",
@@ -199,7 +199,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 538
+      "stars": 545
     },
     {
       "repo": "dranjan/python-plyfile",
@@ -375,7 +375,7 @@
           "title": "fix(core): preserve project metadata on incomplete analysis"
         }
       ],
-      "stars": 27
+      "stars": 28
     },
     {
       "repo": "CallMeJones/blender-agent-bridge",
