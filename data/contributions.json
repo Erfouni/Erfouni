@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92018
+      "stars": 92031
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84888
+      "stars": 84898
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17885
+      "stars": 17918
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4223
+      "stars": 4230
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3780
+      "stars": 3781
     },
     {
       "repo": "cantools/cantools",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2350
+      "stars": 2351
     },
     {
       "repo": "pydicom/pydicom",
@@ -111,7 +111,7 @@
           "title": "Fix crash when the dynamic relocation table header is cut short"
         }
       ],
-      "stars": 2095
+      "stars": 2096
     },
     {
       "repo": "vshulcz/deja-vu",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1965
+      "stars": 1968
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1712
+      "stars": 1715
     },
     {
       "repo": "mozman/ezdxf",
@@ -199,7 +199,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 563
+      "stars": 565
     },
     {
       "repo": "dranjan/python-plyfile",
@@ -365,7 +365,7 @@
           "title": "fix(backend): stabilize relative SQLite database paths"
         }
       ],
-      "stars": 40
+      "stars": 42
     },
     {
       "repo": "Podiom/Podiom",
