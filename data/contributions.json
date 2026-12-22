@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92031
+      "stars": 92054
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 84898
+      "stars": 84925
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 17918
+      "stars": 17970
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10340
+      "stars": 10339
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5371
+      "stars": 5372
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4230
+      "stars": 4234
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3781
+      "stars": 3782
     },
     {
       "repo": "cantools/cantools",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1968
+      "stars": 1970
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1715
+      "stars": 1718
     },
     {
       "repo": "mozman/ezdxf",
@@ -179,7 +179,7 @@
           "title": "Raise PARRECError for an image information line with too few values"
         }
       ],
-      "stars": 811
+      "stars": 812
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -199,7 +199,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 565
+      "stars": 574
     },
     {
       "repo": "dranjan/python-plyfile",
