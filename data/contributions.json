@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92072
+      "stars": 92077
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85006
+      "stars": 85042
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18116
+      "stars": 18154
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10340
+      "stars": 10341
     },
     {
       "repo": "fonttools/fonttools",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4256
+      "stars": 4260
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3788
+      "stars": 3789
     },
     {
       "repo": "cantools/cantools",
@@ -101,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2252
+      "stars": 2253
     },
     {
       "repo": "erocarrera/pefile",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1975
+      "stars": 1977
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1731
+      "stars": 1739
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1597
+      "stars": 1598
     },
     {
       "repo": "nipy/nibabel",
@@ -199,7 +199,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 600
+      "stars": 612
     },
     {
       "repo": "dranjan/python-plyfile",
@@ -398,16 +398,6 @@
       "stars": 25
     },
     {
-      "repo": "BistaDinesh03/critique",
-      "prs": [
-        {
-          "number": 89,
-          "title": "fix(auth): honor configured session lifetime"
-        }
-      ],
-      "stars": 20
-    },
-    {
       "repo": "rajfirke/provena",
       "prs": [
         {
@@ -420,6 +410,16 @@
         }
       ],
       "stars": 20
+    },
+    {
+      "repo": "BistaDinesh03/critique",
+      "prs": [
+        {
+          "number": 89,
+          "title": "fix(auth): honor configured session lifetime"
+        }
+      ],
+      "stars": 19
     },
     {
       "repo": "PicadoLabs/build-with-ai",
