@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92087
+      "stars": 92090
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85092
+      "stars": 85111
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18217
+      "stars": 18255
     },
     {
       "repo": "py-pdf/pypdf",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5378
+      "stars": 5379
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4270
+      "stars": 4275
     },
     {
       "repo": "mikedh/trimesh",
@@ -101,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2254
+      "stars": 2255
     },
     {
       "repo": "erocarrera/pefile",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1983
+      "stars": 1987
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1745
+      "stars": 1753
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1600
+      "stars": 1602
     },
     {
       "repo": "nipy/nibabel",
@@ -182,6 +182,16 @@
       "stars": 812
     },
     {
+      "repo": "EschatiaLabs/localdive",
+      "prs": [
+        {
+          "number": 40,
+          "title": "fix(agent): observe again after typing"
+        }
+      ],
+      "stars": 645
+    },
+    {
       "repo": "mathandy/svgpathtools",
       "prs": [
         {
@@ -190,16 +200,6 @@
         }
       ],
       "stars": 644
-    },
-    {
-      "repo": "EschatiaLabs/localdive",
-      "prs": [
-        {
-          "number": 40,
-          "title": "fix(agent): observe again after typing"
-        }
-      ],
-      "stars": 635
     },
     {
       "repo": "dranjan/python-plyfile",
@@ -251,7 +251,7 @@
           "title": "fix(remote): preserve IPv6 brackets in blob upload locations"
         }
       ],
-      "stars": 307
+      "stars": 308
     },
     {
       "repo": "pycollada/pycollada",
@@ -348,21 +348,21 @@
       "stars": 46
     },
     {
-      "repo": "gopherium/gouncer",
-      "prs": [
-        {
-          "number": 105,
-          "title": "fix(gouncer): clean account names before validation"
-        }
-      ],
-      "stars": 42
-    },
-    {
       "repo": "PHclaw/agentflow",
       "prs": [
         {
           "number": 115,
           "title": "fix(backend): stabilize relative SQLite database paths"
+        }
+      ],
+      "stars": 44
+    },
+    {
+      "repo": "gopherium/gouncer",
+      "prs": [
+        {
+          "number": 105,
+          "title": "fix(gouncer): clean account names before validation"
         }
       ],
       "stars": 42
