@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92091
+      "stars": 92093
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85142
+      "stars": 85166
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18291
+      "stars": 18322
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10342
+      "stars": 10343
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5379
+      "stars": 5381
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4282
+      "stars": 4284
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3792
+      "stars": 3793
     },
     {
       "repo": "cantools/cantools",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2354
+      "stars": 2355
     },
     {
       "repo": "pydicom/pydicom",
@@ -101,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2255
+      "stars": 2254
     },
     {
       "repo": "erocarrera/pefile",
@@ -111,7 +111,7 @@
           "title": "Fix crash when the dynamic relocation table header is cut short"
         }
       ],
-      "stars": 2097
+      "stars": 2098
     },
     {
       "repo": "vshulcz/deja-vu",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1988
+      "stars": 1992
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1754
+      "stars": 1759
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1604
+      "stars": 1606
     },
     {
       "repo": "nipy/nibabel",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 654
+      "stars": 659
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -199,7 +199,7 @@
           "title": "svg2paths: don't crash on a <path> with no d attribute"
         }
       ],
-      "stars": 644
+      "stars": 645
     },
     {
       "repo": "dranjan/python-plyfile",
