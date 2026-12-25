@@ -39,20 +39,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-38fbb7f4e5c3.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-f2fde0d1f0f3.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,093 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-ba7bf7c324d9.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-ab46b55ba7d3.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,099 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-3316ddfe89bf.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-3a741e56bc36.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 85,166 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-0e78aac33995.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-24179410ce34.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 85,202 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-533571a494ac.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-8d3cf7e7438b.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 18,322 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-180b3b2c4c12.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-97f6e6dbb044.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 18,356 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -69,8 +69,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-11a6b83372b8.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-84838bb25345.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,284 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-27374cb9a6d3.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-2efb4f5b95b0.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,297 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
@@ -99,26 +99,26 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/erocarrera/pefile/pull/633">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erocarrera--pefile-compact-dark-9527460699de.svg" />
-    <img src="./assets/contributions/erocarrera--pefile-compact-light-f40b0e201191.svg" width="250" alt="erocarrera/pefile — Fix crash when the dynamic relocation table header is cut short Merged: #633. 2,098 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erocarrera--pefile-compact-dark-bc3f22dc35df.svg" />
+    <img src="./assets/contributions/erocarrera--pefile-compact-light-49d9000e1f22.svg" width="250" alt="erocarrera/pefile — Fix crash when the dynamic relocation table header is cut short Merged: #633. 2,099 stars." />
   </picture>
   </a>
   <a href="https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-f48d3faa8f34.svg" />
-    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-98e96027d428.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,992 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-ac775796b863.svg" />
+    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-760ca5ffde4e.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 1,994 stars." />
   </picture>
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-188ed688e323.svg" />
-    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-75923fa8806f.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,759 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-9525a8e6a50b.svg" />
+    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-bf3bd738227d.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,764 stars." />
   </picture>
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-016f5352924d.svg" />
-    <img src="./assets/contributions/mozman--ezdxf-compact-light-0b8400c9bf6f.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,606 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-1d8bf1c95587.svg" />
+    <img src="./assets/contributions/mozman--ezdxf-compact-light-1e61c27ae3ca.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,608 stars." />
   </picture>
   </a>
   <a href="https://github.com/nipy/nibabel/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -129,8 +129,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/EschatiaLabs/localdive/pull/40">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-354f6f65493b.svg" />
-    <img src="./assets/contributions/eschatialabs--localdive-compact-light-a73afac672fa.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 659 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-1792116019e0.svg" />
+    <img src="./assets/contributions/eschatialabs--localdive-compact-light-de7e7eee03d5.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 666 stars." />
   </picture>
   </a>
   <a href="https://github.com/mathandy/svgpathtools/pull/253">
@@ -153,8 +153,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/flint-fyi/flint/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/flint-fyi--flint-compact-dark-b632a4aa64be.svg" />
-    <img src="./assets/contributions/flint-fyi--flint-compact-light-8a145e31f2e4.svg" width="250" alt="flint-fyi/flint — fix(rule-data): add missing YAML rule mappings Merged: #3709, #3711, #3712. 319 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/flint-fyi--flint-compact-dark-921f51777b61.svg" />
+    <img src="./assets/contributions/flint-fyi--flint-compact-light-6bd42163ffbe.svg" width="250" alt="flint-fyi/flint — fix(rule-data): add missing YAML rule mappings Merged: #3709, #3711, #3712. 320 stars." />
   </picture>
   </a>
   <a href="https://github.com/oras-project/oras-go/pull/1697">

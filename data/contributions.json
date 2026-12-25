@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92093
+      "stars": 92099
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85166
+      "stars": 85202
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18322
+      "stars": 18356
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4284
+      "stars": 4297
     },
     {
       "repo": "mikedh/trimesh",
@@ -111,7 +111,7 @@
           "title": "Fix crash when the dynamic relocation table header is cut short"
         }
       ],
-      "stars": 2098
+      "stars": 2099
     },
     {
       "repo": "vshulcz/deja-vu",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 1992
+      "stars": 1994
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1759
+      "stars": 1764
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1606
+      "stars": 1608
     },
     {
       "repo": "nipy/nibabel",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 659
+      "stars": 666
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -241,7 +241,7 @@
           "title": "fix(rule-data): add missing YAML rule mappings"
         }
       ],
-      "stars": 319
+      "stars": 320
     },
     {
       "repo": "oras-project/oras-go",
