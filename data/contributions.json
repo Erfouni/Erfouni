@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92104
+      "stars": 92107
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85328
+      "stars": 85343
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18461
+      "stars": 18476
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10347
+      "stars": 10348
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5382
+      "stars": 5383
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4318
+      "stars": 4321
     },
     {
       "repo": "mikedh/trimesh",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 2007
+      "stars": 2013
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1783
+      "stars": 1786
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1613
+      "stars": 1614
     },
     {
       "repo": "nipy/nibabel",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 682
+      "stars": 685
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -520,6 +520,20 @@
       "stars": 1
     },
     {
+      "repo": "ElDShell/static-malware-analyzer",
+      "prs": [
+        {
+          "number": 15,
+          "title": "Preserve URL queries without a path"
+        },
+        {
+          "number": 16,
+          "title": "Stream string extraction with bounded reads"
+        }
+      ],
+      "stars": 1
+    },
+    {
       "repo": "layer8labs8/quantpreflight",
       "prs": [
         {
@@ -565,20 +579,6 @@
         {
           "number": 9,
           "title": "Fix Windows preview cleanup for stale browser PIDs"
-        }
-      ],
-      "stars": 0
-    },
-    {
-      "repo": "ElDShell/static-malware-analyzer",
-      "prs": [
-        {
-          "number": 15,
-          "title": "Preserve URL queries without a path"
-        },
-        {
-          "number": 16,
-          "title": "Stream string extraction with bounded reads"
         }
       ],
       "stars": 0
