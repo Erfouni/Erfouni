@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92107
+      "stars": 92108
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85401
+      "stars": 85428
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18528
+      "stars": 18541
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10349
+      "stars": 10350
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5385
+      "stars": 5386
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4334
+      "stars": 4335
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3803
+      "stars": 3805
     },
     {
       "repo": "cantools/cantools",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 2024
+      "stars": 2028
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1788
+      "stars": 1789
     },
     {
       "repo": "mozman/ezdxf",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 692
+      "stars": 693
     },
     {
       "repo": "mathandy/svgpathtools",
