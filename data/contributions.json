@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85373
+      "stars": 85401
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18504
+      "stars": 18528
     },
     {
       "repo": "py-pdf/pypdf",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5383
+      "stars": 5385
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4329
+      "stars": 4334
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3800
+      "stars": 3803
     },
     {
       "repo": "cantools/cantools",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2355
+      "stars": 2356
     },
     {
       "repo": "pydicom/pydicom",
@@ -111,7 +111,7 @@
           "title": "Fix crash when the dynamic relocation table header is cut short"
         }
       ],
-      "stars": 2101
+      "stars": 2102
     },
     {
       "repo": "vshulcz/deja-vu",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 2018
+      "stars": 2024
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 690
+      "stars": 692
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -262,6 +262,16 @@
         }
       ],
       "stars": 251
+    },
+    {
+      "repo": "lrvx/lrvx",
+      "prs": [
+        {
+          "number": 918,
+          "title": "fix: return neutral RSI for flat prices and validate composite periods"
+        }
+      ],
+      "stars": 234
     },
     {
       "repo": "gopherium/gophenberg",
