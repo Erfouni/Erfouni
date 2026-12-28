@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92109
+      "stars": 92111
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85443
+      "stars": 85465
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18558
+      "stars": 18584
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10350
+      "stars": 10352
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5386
+      "stars": 5387
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4338
+      "stars": 4344
     },
     {
       "repo": "mikedh/trimesh",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 2028
+      "stars": 2032
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1789
+      "stars": 1791
     },
     {
       "repo": "mozman/ezdxf",
@@ -165,7 +165,7 @@
           "title": "meshex.stl_loadb: raise ParsingError, not a raw struct.error, on a too-short buffer"
         }
       ],
-      "stars": 1618
+      "stars": 1620
     },
     {
       "repo": "nipy/nibabel",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 695
+      "stars": 697
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -365,7 +365,7 @@
           "title": "fix(backend): stabilize relative SQLite database paths"
         }
       ],
-      "stars": 45
+      "stars": 46
     },
     {
       "repo": "gopherium/gouncer",
