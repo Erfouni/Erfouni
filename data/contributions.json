@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92112
+      "stars": 92115
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85519
+      "stars": 85554
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 18637
+      "stars": 18657
     },
     {
       "repo": "py-pdf/pypdf",
@@ -51,7 +51,7 @@
           "title": "ROB: Give a clear error for an out-of-range XMP date"
         }
       ],
-      "stars": 10351
+      "stars": 10352
     },
     {
       "repo": "fonttools/fonttools",
@@ -61,7 +61,7 @@
           "title": "svgLib.path: raise a clear ValueError instead of IndexError on a truncated command"
         }
       ],
-      "stars": 5387
+      "stars": 5389
     },
     {
       "repo": "build123d/build123d",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4351
+      "stars": 4356
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3806
+      "stars": 3808
     },
     {
       "repo": "cantools/cantools",
@@ -101,7 +101,7 @@
           "title": "Raise EOFError, not struct.error, for a file cut inside an element length"
         }
       ],
-      "stars": 2255
+      "stars": 2256
     },
     {
       "repo": "erocarrera/pefile",
@@ -141,7 +141,7 @@
           "title": "Fix nested WinGet binary discovery in Kimi"
         }
       ],
-      "stars": 2041
+      "stars": 2043
     },
     {
       "repo": "hashgraph-online/awesome-codex-plugins",
@@ -151,7 +151,7 @@
           "title": "Add SolidWorks GPT Plugin"
         }
       ],
-      "stars": 1794
+      "stars": 1795
     },
     {
       "repo": "mozman/ezdxf",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 702
+      "stars": 707
     },
     {
       "repo": "mathandy/svgpathtools",
@@ -241,7 +241,7 @@
           "title": "fix(rule-data): add missing YAML rule mappings"
         }
       ],
-      "stars": 320
+      "stars": 322
     },
     {
       "repo": "oras-project/oras-go",
@@ -317,7 +317,7 @@
           "title": "fix(runtime): run SFC transition hooks"
         }
       ],
-      "stars": 85
+      "stars": 86
     },
     {
       "repo": "8f4e/8f4e",
@@ -500,6 +500,16 @@
       "stars": 2
     },
     {
+      "repo": "openpak/np-community",
+      "prs": [
+        {
+          "number": 2,
+          "title": "Pace chat follower retries after temporary delivery failures"
+        }
+      ],
+      "stars": 2
+    },
+    {
       "repo": "yangflow/oriel",
       "prs": [
         {
@@ -559,16 +569,6 @@
         {
           "number": 50,
           "title": "fix(middleware): apply Fastify logging hooks to parent routes"
-        }
-      ],
-      "stars": 1
-    },
-    {
-      "repo": "openpak/np-community",
-      "prs": [
-        {
-          "number": 2,
-          "title": "Pace chat follower retries after temporary delivery failures"
         }
       ],
       "stars": 1
