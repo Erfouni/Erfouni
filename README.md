@@ -30,8 +30,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
 <a href="https://github.com/search?q=author%3AErfouni+is%3Apr+is%3Amerged+-user%3AErfouni&type=pullrequests">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-b4a862884bfd.svg" />
-    <img src="./assets/contributions/impact-compact-light-32a5fa489259.svg" width="758" alt="Open Source Impact — 50 external projects, 78 merged pull requests" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-47af76e32a6d.svg" />
+    <img src="./assets/contributions/impact-compact-light-b28bd4a2cc68.svg" width="758" alt="Open Source Impact — 51 external projects, 79 merged pull requests" />
   </picture>
 </a>
 </p>
@@ -39,26 +39,26 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-35c23fcd59a6.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-c0119f6ab560.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,114 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-600231891eb5.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-62691c7c2c78.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,113 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-d85bbf3b1c94.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-c5004a584269.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 85,701 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-987345143a37.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-4af9d4223260.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 85,725 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-bc4d8b917a73.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-0c5abf6ecab0.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 18,863 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-22e02830df1f.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-0053352e5da6.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 18,887 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/py-pdf--pypdf-compact-dark-49a683ae66fc.svg" />
-    <img src="./assets/contributions/py-pdf--pypdf-compact-light-0a3082bea163.svg" width="250" alt="py-pdf/pypdf — ROB: Give a clear error for an out-of-range XMP date Merged: #4199, #4201. 10,352 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/py-pdf--pypdf-compact-dark-9a4e3723045d.svg" />
+    <img src="./assets/contributions/py-pdf--pypdf-compact-light-2c7af3ef19c2.svg" width="250" alt="py-pdf/pypdf — ROB: Give a clear error for an out-of-range XMP date Merged: #4199, #4201. 10,353 stars." />
   </picture>
   </a>
   <a href="https://github.com/fonttools/fonttools/pull/4254">
@@ -69,8 +69,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-7e40921e24a7.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-91759c2b711b.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,392 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-6972b900064c.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-f79b593ae3cc.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,395 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
@@ -94,25 +94,25 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 </p>
 
 <details>
-<summary>Show 41 more projects</summary>
+<summary>Show 42 more projects</summary>
 
 <p align="center">
   <a href="https://github.com/erocarrera/pefile/pull/633">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erocarrera--pefile-compact-dark-546d0c6eabcb.svg" />
-    <img src="./assets/contributions/erocarrera--pefile-compact-light-389e0c6f38dc.svg" width="250" alt="erocarrera/pefile — Fix crash when the dynamic relocation table header is cut short Merged: #633. 2,103 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erocarrera--pefile-compact-dark-a5cc8caff2e0.svg" />
+    <img src="./assets/contributions/erocarrera--pefile-compact-light-a5ddeca2f09c.svg" width="250" alt="erocarrera/pefile — Fix crash when the dynamic relocation table header is cut short Merged: #633. 2,104 stars." />
   </picture>
   </a>
   <a href="https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-cb51424329f2.svg" />
-    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-61688940651c.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 2,058 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-e6bacddc4eac.svg" />
+    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-267f5ea77a25.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 2,059 stars." />
   </picture>
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-876cd3c2b602.svg" />
-    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-4316537a1b08.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,806 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-a1e04d6b7c49.svg" />
+    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-20c32a01fdcb.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,807 stars." />
   </picture>
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -129,8 +129,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/EschatiaLabs/localdive/pull/40">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-3f57d5c26c21.svg" />
-    <img src="./assets/contributions/eschatialabs--localdive-compact-light-0282c1af3a8b.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 724 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/eschatialabs--localdive-compact-dark-cc476230e1fc.svg" />
+    <img src="./assets/contributions/eschatialabs--localdive-compact-light-baa6d589824b.svg" width="250" alt="EschatiaLabs/localdive — fix(agent): observe again after typing  Merged: #40. 726 stars." />
   </picture>
   </a>
   <a href="https://github.com/mathandy/svgpathtools/pull/253">
@@ -171,8 +171,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/lrvx/lrvx/pull/918">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/lrvx--lrvx-compact-dark-818515c467c9.svg" />
-    <img src="./assets/contributions/lrvx--lrvx-compact-light-2389122202b4.svg" width="250" alt="lrvx/lrvx — fix: return neutral RSI for flat prices and validate composite periods Merged: #918. 234 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/lrvx--lrvx-compact-dark-92c570f4a580.svg" />
+    <img src="./assets/contributions/lrvx--lrvx-compact-light-90df138076b2.svg" width="250" alt="lrvx/lrvx — fix: return neutral RSI for flat prices and validate composite periods Merged: #918. 235 stars." />
   </picture>
   </a>
   <a href="https://github.com/gopherium/gophenberg/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -269,6 +269,12 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/elysium-labs-eu--eos-compact-dark-bcdc01eb8e52.svg" />
     <img src="./assets/contributions/elysium-labs-eu--eos-compact-light-f4eefa95e859.svg" width="250" alt="Elysium-Labs-EU/eos — fix: resolve home-relative runtime paths consistently Merged: #344. 4 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/alvaroslzar/GRAVITYp/pull/48">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/alvaroslzar--gravityp-compact-dark-4ffde71eff97.svg" />
+    <img src="./assets/contributions/alvaroslzar--gravityp-compact-light-8719814d3819.svg" width="250" alt="alvaroslzar/GRAVITYp — fix: preserve fractional emission intensities for integer radii Merged: #48. 3 stars." />
   </picture>
   </a>
   <a href="https://github.com/duramson/eeg-bewegungsdaten/pull/8">
