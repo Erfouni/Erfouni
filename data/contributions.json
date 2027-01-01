@@ -9,7 +9,7 @@
           "title": "Core: Keep component icons for components with subcomponents"
         }
       ],
-      "stars": 92121
+      "stars": 92120
     },
     {
       "repo": "ruvnet/ruflo",
@@ -19,7 +19,7 @@
           "title": "fix(memory): keep database locks owned during long writes"
         }
       ],
-      "stars": 85860
+      "stars": 85877
     },
     {
       "repo": "erkamyaman/rust-anything",
@@ -37,7 +37,7 @@
           "title": "test(native): isolate the slow-port benchmark verdict"
         }
       ],
-      "stars": 19012
+      "stars": 19035
     },
     {
       "repo": "py-pdf/pypdf",
@@ -71,7 +71,7 @@
           "title": "Make ShapeList set de-duplication order deterministic"
         }
       ],
-      "stars": 4408
+      "stars": 4411
     },
     {
       "repo": "mikedh/trimesh",
@@ -81,7 +81,7 @@
           "title": "Raise a clear error for out-of-range face indices in OFF files"
         }
       ],
-      "stars": 3816
+      "stars": 3817
     },
     {
       "repo": "cantools/cantools",
@@ -91,7 +91,7 @@
           "title": "DBC: don't fail the load when VFrameFormat has no default"
         }
       ],
-      "stars": 2360
+      "stars": 2361
     },
     {
       "repo": "pydicom/pydicom",
@@ -189,7 +189,7 @@
           "title": "fix(agent): observe again after typing"
         }
       ],
-      "stars": 732
+      "stars": 734
     },
     {
       "repo": "mathandy/svgpathtools",
