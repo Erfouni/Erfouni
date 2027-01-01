@@ -30,8 +30,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
 <a href="https://github.com/search?q=author%3AErfouni+is%3Apr+is%3Amerged+-user%3AErfouni&type=pullrequests">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-47af76e32a6d.svg" />
-    <img src="./assets/contributions/impact-compact-light-b28bd4a2cc68.svg" width="758" alt="Open Source Impact — 51 external projects, 79 merged pull requests" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/impact-compact-dark-3c22eb6cf364.svg" />
+    <img src="./assets/contributions/impact-compact-light-995c2dd5b8fe.svg" width="758" alt="Open Source Impact — 52 external projects, 80 merged pull requests" />
   </picture>
 </a>
 </p>
@@ -39,20 +39,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 <p align="center">
   <a href="https://github.com/storybookjs/storybook/pull/37234">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-e6143fc9b843.svg" />
-    <img src="./assets/contributions/storybookjs--storybook-compact-light-b008a8e6eb2c.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,121 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/storybookjs--storybook-compact-dark-9cc9be928990.svg" />
+    <img src="./assets/contributions/storybookjs--storybook-compact-light-8c18e9d540ed.svg" width="250" alt="storybookjs/storybook — Core: Keep component icons for components with subcomponents Merged: #37234. 92,124 stars." />
   </picture>
   </a>
   <a href="https://github.com/ruvnet/ruflo/pull/4822">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-462cd421ecb0.svg" />
-    <img src="./assets/contributions/ruvnet--ruflo-compact-light-3669241bd047.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 85,920 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/ruvnet--ruflo-compact-dark-176e6584f3ad.svg" />
+    <img src="./assets/contributions/ruvnet--ruflo-compact-light-3a6ab04b3b86.svg" width="250" alt="ruvnet/ruflo — fix(memory): keep database locks owned during long writes Merged: #4822. 85,945 stars." />
   </picture>
   </a>
   <a href="https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-fcd5d67796b5.svg" />
-    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-3f869012b860.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 19,075 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/erkamyaman--rust-anything-compact-dark-a7db97c8a97a.svg" />
+    <img src="./assets/contributions/erkamyaman--rust-anything-compact-light-9c2d0a498f93.svg" width="250" alt="erkamyaman/rust-anything — test(native): isolate the slow-port benchmark verdict Merged: #1829, #2058, #2074. 19,109 stars." />
   </picture>
   </a>
   <a href="https://github.com/py-pdf/pypdf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -69,14 +69,14 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/build123d/build123d/pull/1489">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-659cf5cf3f3d.svg" />
-    <img src="./assets/contributions/build123d--build123d-compact-light-709803ac51cd.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,418 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/build123d--build123d-compact-dark-150ff9c9979f.svg" />
+    <img src="./assets/contributions/build123d--build123d-compact-light-d9cf1eded175.svg" width="250" alt="build123d/build123d — Make ShapeList set de-duplication order deterministic Merged: #1489. 4,426 stars." />
   </picture>
   </a>
   <a href="https://github.com/mikedh/trimesh/pull/2619">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-fb88d1402e2a.svg" />
-    <img src="./assets/contributions/mikedh--trimesh-compact-light-cab720a191c9.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,817 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mikedh--trimesh-compact-dark-af4308cb5bce.svg" />
+    <img src="./assets/contributions/mikedh--trimesh-compact-light-6cc26da90e59.svg" width="250" alt="mikedh/trimesh — Validate OFF face indices before they corrupt mesh loading. Merged: #2619. 3,818 stars." />
   </picture>
   </a>
   <a href="https://github.com/cantools/cantools/pull/857">
@@ -94,7 +94,7 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
 </p>
 
 <details>
-<summary>Show 42 more projects</summary>
+<summary>Show 43 more projects</summary>
 
 <p align="center">
   <a href="https://github.com/erocarrera/pefile/pull/633">
@@ -105,20 +105,20 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/vshulcz/deja-vu/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-6cf1dbd57cb0.svg" />
-    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-17b7243cd52f.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 2,066 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/vshulcz--deja-vu-compact-dark-73c257fd4914.svg" />
+    <img src="./assets/contributions/vshulcz--deja-vu-compact-light-4e63b8dbfc0b.svg" width="250" alt="vshulcz/deja-vu — Fix nested WinGet binary discovery in Kimi Merged: #6539, #6546, #6551, #6591, #6654, #6661. 2,067 stars." />
   </picture>
   </a>
   <a href="https://github.com/hashgraph-online/awesome-codex-plugins/pull/313">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-5e525655ffb7.svg" />
-    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-ee16331060b7.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,819 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-dark-05de2021553d.svg" />
+    <img src="./assets/contributions/hashgraph-online--awesome-codex-plugins-compact-light-32fb6a8cf765.svg" width="250" alt="hashgraph-online/awesome-codex-plugins — Contribute the SolidWorks GPT Plugin to the Codex ecosystem. Merged: #313. 1,820 stars." />
   </picture>
   </a>
   <a href="https://github.com/mozman/ezdxf/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-a7b543125c23.svg" />
-    <img src="./assets/contributions/mozman--ezdxf-compact-light-d198ab4f03c5.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,636 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/mozman--ezdxf-compact-dark-d9f711434129.svg" />
+    <img src="./assets/contributions/mozman--ezdxf-compact-light-837516ccabf8.svg" width="250" alt="mozman/ezdxf — Correct OBJ vertex parsing and handle truncated binary STL. Merged: #1423, #1424. 1,638 stars." />
   </picture>
   </a>
   <a href="https://github.com/nipy/nibabel/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
@@ -153,8 +153,8 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
   </a>
   <a href="https://github.com/flint-fyi/flint/pulls?q=is%3Apr+is%3Amerged+author%3AErfouni">
     <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/flint-fyi--flint-compact-dark-7dd7800e8f5c.svg" />
-    <img src="./assets/contributions/flint-fyi--flint-compact-light-3e73a7f7a978.svg" width="250" alt="flint-fyi/flint — fix(rule-data): add missing YAML rule mappings Merged: #3709, #3711, #3712. 322 stars." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/flint-fyi--flint-compact-dark-a6b3a543f720.svg" />
+    <img src="./assets/contributions/flint-fyi--flint-compact-light-e5f21c8057a9.svg" width="250" alt="flint-fyi/flint — fix(rule-data): add missing YAML rule mappings Merged: #3709, #3711, #3712. 323 stars." />
   </picture>
   </a>
   <a href="https://github.com/oras-project/oras-go/pull/1697">
@@ -347,6 +347,12 @@ I'm **Erfouni**, an AI/ML builder interested in systems that do more than genera
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/openpak--wfc-gpsp-compact-dark-24a3915c0ab4.svg" />
     <img src="./assets/contributions/openpak--wfc-gpsp-compact-light-cd830a33c9b6.svg" width="250" alt="openpak/wfc-gpsp — Handle split GameSpy requests across TCP reads Merged: #2. 0 stars." />
+  </picture>
+  </a>
+  <a href="https://github.com/oskerine/mcp-doctor/pull/14">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions/oskerine--mcp-doctor-compact-dark-4807ef56ff2e.svg" />
+    <img src="./assets/contributions/oskerine--mcp-doctor-compact-light-99d936a174a2.svg" width="250" alt="oskerine/mcp-doctor — fix: warn on invalid UTF-8 TOML configs Merged: #14. 0 stars." />
   </picture>
   </a>
 </p>
